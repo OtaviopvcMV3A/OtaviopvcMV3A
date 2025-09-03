@@ -16,7 +16,3 @@
 <img align="left" height="150" src="https://media1.tenor.com/m/3AKQuEt7pGAAAAAd/edward-elric-fma.gif"  />
 
 ###
-
-<img src="https://raw.githubusercontent.com/OtaviopvcMV3A/OtaviopvcMV3A/output/snake.svg" alt="Snake animation" />
-
-###
